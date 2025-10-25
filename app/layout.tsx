@@ -7,7 +7,7 @@ const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
   title: "Monad Mini-Game",
-  description: "A fun and rewarding mini-game with Web3 ownership",
+  description: "A fun and rewarding mini-game leveraging Web3 for unique ownership and incentives",
 };
 
 export default function RootLayout({

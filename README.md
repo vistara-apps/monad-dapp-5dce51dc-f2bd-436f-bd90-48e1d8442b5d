@@ -1,15 +1,14 @@
 # Monad Mini-Game
 
-A fun and rewarding mini-game built on Monad Testnet with Web3 ownership and tokenized rewards.
+A fun and rewarding mini-game built on Monad Testnet that leverages Web3 for unique ownership and incentives.
 
 ## Features
 
-- **Dynamic Gameplay**: Interactive game with collectibles and obstacles
-- **Web3 Integration**: Connect wallet and interact with Monad blockchain
-- **NFT Ownership**: Earn and own in-game assets as NFTs
-- **Token Rewards**: Earn MON tokens through gameplay
-- **Player Progression**: Level up and unlock new content
-- **Real-time Stats**: Track your performance and earnings
+- **Dynamic Gameplay**: Click-based game with progressive difficulty and multipliers
+- **NFT Rewards**: Earn and own unique NFT achievements as you level up
+- **Player-Driven Economy**: Trade NFTs and earn MON tokens through gameplay
+- **Real-time Stats**: Track your progress, balance, and achievements
+- **Monad Integration**: Built on Monad's high-performance blockchain (10,000+ TPS, instant finality)
 
 ## Tech Stack
 
@@ -17,7 +16,7 @@ A fun and rewarding mini-game built on Monad Testnet with Web3 ownership and tok
 - React 19
 - Wagmi v2 for wallet connection
 - Viem v2 for blockchain interactions
-- Tailwind CSS for styling
+- TailwindCSS for styling
 - TypeScript
 
 ## Getting Started
@@ -27,7 +26,7 @@ A fun and rewarding mini-game built on Monad Testnet with Web3 ownership and tok
 npm install
 ```
 
-2. Create `.env.local` file:
+2. Create a `.env.local` file:
 ```bash
 cp .env.local.example .env.local
 ```
@@ -50,21 +49,20 @@ npm run dev
 
 ## How to Play
 
-1. Connect your wallet (MetaMask, WalletConnect, etc.)
-2. Ensure you're on Monad Testnet
-3. Click "Start Game" to begin
-4. Click to move your character and collect yellow coins
-5. Avoid red obstacles
-6. Complete levels to earn MON tokens and NFT rewards
-7. View your assets in the Inventory tab
+1. Connect your wallet (MetaMask, WalletConnect, or Coinbase Wallet)
+2. Switch to Monad Testnet when prompted
+3. Click the game button to earn points
+4. Build up your multiplier with consecutive clicks
+5. Level up to unlock NFT rewards
+6. Claim your NFTs and trade them with other players
 
 ## Smart Contract Integration
 
-The game integrates with Monad smart contracts for:
+The game integrates with Monad Testnet for:
 - NFT minting (ERC-721)
-- Token rewards (ERC-20)
-- Achievement tracking
-- Player progression
+- Token transfers (MON)
+- Asset ownership verification
+- Marketplace transactions
 
 ## License
 

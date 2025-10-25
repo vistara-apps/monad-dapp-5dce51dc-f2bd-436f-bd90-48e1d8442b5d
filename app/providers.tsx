@@ -31,7 +31,7 @@ export const monadTestnet = defineChain({
 const config = createConfig({
   chains: [monadTestnet],
   transports: {
-    [monadTestnet.id]: http('https://testnet.monad.xyz'),
+    [monadTestnet.id]: http(),
   },
   connectors: [
     injected(),
